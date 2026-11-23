@@ -8,6 +8,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import useSEO from "@/hooks/useSEO";
+import TreasuryCalculator from "@/components/TreasuryCalculator";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -175,6 +176,7 @@ const TreasuryPage = () => {
         </div>
       </section>
 
+      <section className="py-16 bg-[rgb(202,251,229)]"><div className="max-w-7xl mx-auto px-4"><TreasuryCalculator /></div></section>
       {/* How Treasury Management Works */}
       <section className="py-16 bg-white" data-testid="calculator-section">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

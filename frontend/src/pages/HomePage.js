@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import TreasuryCalculator from "@/components/TreasuryCalculator";
 import {
   TrendingUp,
   Rocket,
@@ -224,6 +225,8 @@ const HomePage = () => {
               Idle current account balances earn nothing. Deploy that surplus into SEBI-regulated liquid and debt mutual funds — with the flexibility of T+1 access.
             </p>
           </div>
+
+          <TreasuryCalculator />
 
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
