@@ -676,3 +676,221 @@ blogPosts.push(
 );
 
 export const getBlogPost = (slug) => blogPosts.find((p) => p.slug === slug);
+
+blogPosts.unshift(
+  {
+    slug: "how-debt-mutual-funds-are-taxed-in-2026",
+    title: "How Debt Mutual Funds Are Taxed in 2026",
+    excerpt:
+      "No more indexation, no special rate — debt fund gains are now taxed as ordinary business income. Here is exactly how it works and what it means for businesses parking idle cash.",
+    category: "Tax & Compliance",
+    readTime: "5 min read",
+    date: "2026-08-20",
+    dateLabel: "20 Aug 2026",
+    author: "Finofiii Editorial",
+    metaDescription:
+      "Debt mutual fund taxation in 2026 explained: short-term and long-term capital gains rates, how gains are added to business income, and what businesses need to know when filing returns.",
+    keywords:
+      "debt mutual fund tax 2026, debt fund STCG LTCG, mutual fund taxation India, liquid fund tax business, treasury management tax",
+    content: [
+      {
+        type: "lead",
+        text: "The tax treatment of debt mutual funds changed significantly in 2023 and those rules are still in force in 2026. If you are a business using liquid or short-duration funds to park idle cash, understanding this is not optional — it affects your effective cost of using treasury instruments.",
+      },
+      {
+        type: "heading",
+        text: "What changed in 2023",
+      },
+      {
+        type: "paragraph",
+        text: "Before April 2023, debt fund gains held for more than three years qualified for Long-Term Capital Gains (LTCG) with indexation, which could reduce the taxable amount significantly. The Finance Act 2023 removed this benefit. All gains from debt mutual funds — regardless of how long you held them — are now added to your total income and taxed at your applicable slab rate.",
+      },
+      {
+        type: "heading",
+        text: "How gains are taxed today",
+      },
+      {
+        type: "table",
+        headers: ["Holding period", "Tax treatment"],
+        rows: [
+          ["Less than 3 years (Short-Term)", "Added to income; taxed at your slab rate"],
+          ["3 years or more (Long-Term)", "Also added to income; taxed at your slab rate — no indexation, no flat rate"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For businesses, the slab rate is effectively the corporate tax rate — 25% for most domestic companies (with surcharge and cess). This means a business holding a liquid fund for 30 days or 3 years faces the same tax outcome: income inclusion at the company's rate.",
+      },
+      {
+        type: "heading",
+        text: "Does this make debt funds less useful for businesses?",
+      },
+      {
+        type: "paragraph",
+        text: "Not necessarily. The key comparison is not against an equity product — it is against a current account earning zero, or a fixed deposit. FD interest is also taxed as income at your slab rate, and comes with TDS. Debt funds do not attract TDS for non-individual investors unless certain thresholds apply. The liquidity of overnight and liquid funds — money back typically in one business day — remains a practical advantage regardless of the tax treatment.",
+      },
+      {
+        type: "callout",
+        text: "The main takeaway for a CFO: budget for income-tax on debt fund gains exactly as you would for FD interest. The tax treatment is now the same; the liquidity is usually better.",
+      },
+      {
+        type: "heading",
+        text: "What about gains taxed as LTCG at 12.5%?",
+      },
+      {
+        type: "paragraph",
+        text: "The 12.5% LTCG rate (above ₹1.25 lakh per year) applies only to equity and equity-oriented funds held for more than one year. Debt funds do not qualify for this rate. Any Groww or other platform that shows a 12.5% LTCG row for a debt fund is showing the equity rate line; it does not apply to pure debt funds.",
+      },
+      {
+        type: "heading",
+        text: "Practical points for treasury management",
+      },
+      {
+        type: "list",
+        items: [
+          "Gains from liquid and overnight funds are business income. They appear in P&L, not capital account.",
+          "No TDS is deducted for domestic companies on mutual fund redemptions (verify with your CA for your specific situation).",
+          "Because the tax rate is the same as FD, the differentiator is liquidity, flexibility and the absence of a lock-in or premature withdrawal penalty.",
+          "Consult your CA before making treasury decisions based on tax assumptions.",
+        ],
+      },
+      {
+        type: "disclaimer",
+        text: "This article is for general information only and is not tax or investment advice. Tax rules can change. Consult your Chartered Accountant for advice specific to your situation. Mutual fund investments are subject to market risks.",
+      },
+    ],
+  },
+  {
+    slug: "ber-vs-ter-what-changed-on-groww-and-what-it-means",
+    title: "BER vs TER: What Changed on Groww (and Why It Matters for Your Fund Choice)",
+    excerpt:
+      "Groww recently switched from showing TER to BER on fund pages. This is not just a label change — it affects how you compare fund costs. Here is what each number means.",
+    category: "Mutual Funds",
+    readTime: "4 min read",
+    date: "2026-08-18",
+    dateLabel: "18 Aug 2026",
+    author: "Finofiii Editorial",
+    metaDescription:
+      "Groww now shows Base Expense Ratio (BER) instead of Total Expense Ratio (TER). Learn what BER and TER mean, the difference, and how to compare mutual fund costs correctly.",
+    keywords:
+      "BER vs TER, base expense ratio, total expense ratio, Groww mutual fund, expense ratio comparison, liquid fund cost",
+    content: [
+      {
+        type: "lead",
+        text: "If you have checked a mutual fund on Groww recently, you may have noticed the expense ratio number looks smaller than before. Groww has switched from displaying the Total Expense Ratio (TER) to the Base Expense Ratio (BER). It is worth understanding what this means before comparing funds.",
+      },
+      {
+        type: "heading",
+        text: "What is TER?",
+      },
+      {
+        type: "paragraph",
+        text: "The Total Expense Ratio is the complete annual cost of running a mutual fund scheme, expressed as a percentage of average daily net assets. It includes the fund manager's fee, registrar costs, custodian charges, audit fees, distribution commission (in regular plans), and any other permissible expenses. The NAV you see every day already has TER deducted — you do not pay it separately.",
+      },
+      {
+        type: "heading",
+        text: "What is BER?",
+      },
+      {
+        type: "paragraph",
+        text: "The Base Expense Ratio is a subset of TER. It covers the core management and operational costs, but excludes certain additional charges — most notably, the goods and services tax (GST) on the management fee and distribution-related costs that SEBI permits to be charged over the base. BER is always equal to or lower than TER for the same fund.",
+      },
+      {
+        type: "table",
+        headers: ["", "TER", "BER"],
+        rows: [
+          ["What it includes", "All permissible charges", "Core management and operational costs only"],
+          ["Includes GST on fees?", "Yes", "No"],
+          ["Number shown to investor", "Previously the standard", "Now shown on Groww"],
+          ["Which is higher?", "TER is always ≥ BER", "BER is always ≤ TER"],
+        ],
+      },
+      {
+        type: "heading",
+        text: "Why does this matter when comparing funds?",
+      },
+      {
+        type: "paragraph",
+        text: "If you are comparing two funds and one platform shows BER while another shows TER, the fund with the BER figure will appear cheaper. It is not necessarily cheaper — you are just seeing different numbers. For a fair comparison, make sure you are always looking at the same metric across funds. The fund's factsheet and AMFI data show TER; you can use that for a consistent comparison.",
+      },
+      {
+        type: "callout",
+        text: "For liquid and overnight funds, expense ratios are typically very low — often 0.10% to 0.30% per annum. The BER vs TER difference is small in absolute rupee terms on short-duration holdings, but it still matters when you are comparing options.",
+      },
+      {
+        type: "heading",
+        text: "What to use when evaluating treasury instruments",
+      },
+      {
+        type: "paragraph",
+        text: "When a business is evaluating liquid or ultra-short duration funds for treasury purposes, the expense ratio is one factor among several. The fund category, the underlying portfolio credit quality, the scheme's redemption timeline, and the tax treatment all matter. A fund with a marginally lower BER but longer redemption processing is not automatically the better treasury choice.",
+      },
+      {
+        type: "disclaimer",
+        text: "This article is for general information only. Mutual fund investments are subject to market risks. Read all scheme-related documents carefully before investing.",
+      },
+    ],
+  },
+  {
+    slug: "rbi-repo-rate-unchanged-what-it-means-for-liquid-funds",
+    title: "RBI Keeps Repo Rate Unchanged at 5.25%: What It Means for Liquid Funds",
+    excerpt:
+      "The RBI held rates steady in its latest MPC meeting. For businesses parking cash in liquid and overnight funds, here is how the rate pause affects your treasury decisions.",
+    category: "Market Updates",
+    readTime: "4 min read",
+    date: "2026-08-25",
+    dateLabel: "25 Aug 2026",
+    author: "Finofiii Editorial",
+    metaDescription:
+      "RBI repo rate held at 5.25% in August 2026. What a rate pause means for liquid funds, overnight funds and business treasury management — practical implications explained.",
+    keywords:
+      "RBI repo rate 2026, repo rate unchanged, liquid fund repo rate, treasury management RBI, overnight fund rate pause",
+    content: [
+      {
+        type: "lead",
+        text: "The Reserve Bank of India's Monetary Policy Committee kept the policy repo rate unchanged at 5.25% at its recent meeting. For businesses managing idle cash through liquid and overnight mutual funds, understanding the connection between the repo rate and short-duration fund behaviour is practically useful.",
+      },
+      {
+        type: "heading",
+        text: "How the repo rate affects liquid and overnight funds",
+      },
+      {
+        type: "paragraph",
+        text: "Liquid and overnight funds invest in very short-term instruments: treasury bills, commercial paper, certificates of deposit and repo agreements. The yields on these instruments track the repo rate closely. When the RBI raises rates, yields on these instruments tend to rise and fund NAVs benefit. When the RBI cuts rates, the reverse happens. When rates are on hold, yields stay broadly stable.",
+      },
+      {
+        type: "heading",
+        text: "What a rate pause means for a business treasurer",
+      },
+      {
+        type: "list",
+        items: [
+          "Overnight fund NAV accrual remains broadly consistent day-to-day — there is no sudden reset when rates hold steady.",
+          "Liquid fund portfolios (up to 91-day maturity) also reflect stability when the short end of the curve is anchored.",
+          "A rate pause does not mean rates will stay flat forever. If a cut is expected in the next meeting, longer-duration debt funds may gain more than liquid funds — but that comes with more NAV volatility.",
+          "For short-term operational cash — money needed within days or weeks — the choice of overnight or liquid fund does not change simply because rates held steady.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Should a rate pause change your treasury approach?",
+      },
+      {
+        type: "paragraph",
+        text: "For businesses whose primary goal is liquidity — keeping operational cash accessible within one business day — a rate pause is not a reason to shift strategy. The case for liquid funds relative to a current account earning zero does not depend on whether the RBI is cutting, hiking or holding. The comparison is between earning something on idle money versus earning nothing, with equivalent-day access in both cases.",
+      },
+      {
+        type: "paragraph",
+        text: "Where the rate outlook becomes relevant is when a business has a larger surplus it does not need for three to twelve months. In that case, locking into slightly longer duration funds when a rate cut cycle begins may offer a marginal NAV tailwind. That is a tactical decision, not a default one, and it involves more risk than a pure liquid fund.",
+      },
+      {
+        type: "callout",
+        text: "RBI's GDP growth forecast for FY27 is 7.4%. A stable-rate, growing-economy environment typically supports steady credit quality in short-duration debt fund portfolios — which is what most business treasurers care about most.",
+      },
+      {
+        type: "disclaimer",
+        text: "This article is for general information only and is not investment advice. Mutual fund investments are subject to market risks. Read all scheme-related documents carefully. Consult your financial advisor before making investment decisions.",
+      },
+    ],
+  }
+);
